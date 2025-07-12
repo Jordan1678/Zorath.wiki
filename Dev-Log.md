@@ -8,3 +8,12 @@ created ` dev_island.tscn ` its a WoW reference
 What I want to do next
 Create a simple console for quick scene switches or spawning entity's and Debug stuff would be good
 
+### Day 2 
+
+I spent about an hour on this I'm hoping Saturday to get a 8hour day in
+
+What I've done
+Finished a simple console with 1 finished command and 1 unfinished
+
+What I want to do next
+add scene switching command get started on a basic player
