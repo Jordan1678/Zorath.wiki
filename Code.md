@@ -14,6 +14,6 @@ func _ready():
 ```
 
 ### Functions:
-### toggle_debug_mode() -> void
+#### toggle_debug_mode() -> void
 toggles `debug_mode` to its opposite
 
