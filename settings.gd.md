@@ -48,7 +48,7 @@ func load_settings():
     var err = config.load(CONFIG_PATH)
     if err == OK:
         for key in settings.keys():
-            if config.has_section_key(key.get_slice("/", 0), key.get:
+            if config.has_section_key(key.get_slice("/", 0), key.get_slice("/", 1)):
                 settings[key] = config.get_value(
                     key.get_slice("/", 0), key.get_slice("/", 1), settings[key]
                 )
