@@ -1,0 +1,1 @@
+qwen3:8b coming in clutch with the doc carry
