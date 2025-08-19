@@ -23,8 +23,8 @@ These variables are accessible globally via `Utils`.
 | Variable         | Type      | Description                          |
 |------------------|-----------|--------------------------------------|
 | `dev_console`    | `CanvasLayer` | Reference to the debug console node |
-| `debug_mode`     | `bool`    | Global flag to enable/disable debug output |
-| `debug_tag`      | `String`  | Prefix for debug messages (e.g., `[debug]: `) |
+| `settings`      | `var`  | Default Settings Values |
+| `config`     | `var`    | Reference to the save file |
 
 ---
 
