@@ -1,6 +1,7 @@
 ### The start of the work
 
 🟩 = Finished
+
 🟨 = Work in progress
 
 ### **Phase 1: Core Framework**  
