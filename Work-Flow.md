@@ -1,5 +1,8 @@
 ### The start of the work
 
+🟩 = Finished
+🟨 = Work in progress
+
 ### **Phase 1: Core Framework**  
 These are foundational systems that establish the game's base functionality:  
 - **Utils**: General-purpose helper functions for math, debugging, and logic [1].  
