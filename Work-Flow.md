@@ -2,7 +2,7 @@
 
 🟩 = Finished
 
-🟪 = Done but other systems still need to be added to it
+🟪 = Progress dependent on other things
 
 🟨 = Work in progress
 
