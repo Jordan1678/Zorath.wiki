@@ -13,7 +13,7 @@ These are foundational systems that establish the game's base functionality:
 - 🟪 **Utils**: General-purpose helper functions for math, debugging, and logic.  
 - 🟩 **GameConstants**: Stores core values like movement speed or health caps, accessible via `Utils.get_value("key")` [1].
 - 🟪 **GameState**: Tracks the game's current mode (e.g., MENU, PLAYING) and level progress, used by SaveManager, SceneManager, and gameplay logic [1].  
-- **SceneManager**: Manages scene transitions and loading/unloading, essential for entering the game world from the menu [1].  
+- 🟪 **SceneManager**: Manages scene transitions and loading/unloading, essential for entering the game world from the menu [1].  
 - **SaveManager**: Central system for saving/loading game data, can be stubbed initially without a full GameSave implementation [1].  
 
 ### **Phase 2: UI & Player Control**  
